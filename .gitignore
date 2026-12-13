@@ -1,0 +1,10 @@
+__pycache__/
+.env*
+*.key
+*.pem
+.cache/
+.paper/
+.venv/
+.impeccable/
+node_modules/
+*.log
